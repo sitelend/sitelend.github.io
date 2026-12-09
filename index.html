@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Сайты, карточки товаров и инфографика — SiteLend.studio</title>
+  <meta name="description" content="Создание сайтов-визиток и лендингов, оформление карточек товаров для Wildberries и Ozon, инфографика для маркетплейсов и соцсетей. Сроки от 2 дней, цены от 3 000 ₽.">
+  <meta name="keywords" content="создание сайтов, сайт-визитка, лендинг, карточки товаров, инфографика, Wildberries, Ozon, Яндекс Маркет">
+  <meta name="author" content="SiteLend.studio">
+
+  <link rel="canonical" href="https://sitelend.studio/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f172a">
+
+  <!-- Иконки -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Open Graph (Telegram, VK, WhatsApp, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="SiteLend.studio">
+  <meta property="og:title" content="Сайты, карточки товаров и инфографика — SiteLend.studio">
+  <meta property="og:description" content="Сайты-визитки и лендинги, карточки для WB и Ozon, инфографика. Сроки от 2 дней.">
+  <meta property="og:url" content="https://sitelend.studio/">
+  <meta property="og:image" content="https://sitelend.studio/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SiteLend.studio — сайты, карточки товаров, инфографика">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Сайты, карточки товаров и инфографика — SiteLend.studio">
+  <meta name="twitter:description" content="Сайты-визитки, карточки для WB и Ozon, инфографика. Сроки от 2 дней.">
+  <meta name="twitter:image" content="https://sitelend.studio/img/og-cover.jpg">
+
+  <!-- Микроразметка Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "SiteLend.studio",
+    "description": "Создание сайтов, оформление карточек товаров для маркетплейсов, инфографика.",
+    "url": "https://sitelend.studio/",
+    "image": "https://sitelend.studio/img/og-cover.jpg",
+    "email": "hello@example.com",
+    "priceRange": "от 3 000 ₽",
+    "areaServed": "RU",
+    "sameAs": [
+      "https://t.me/username"
+    ],
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Создание сайтов" },
+        "priceCurrency": "RUB",
+        "price": "3000"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Карточки товаров и инфографика" },
+        "priceCurrency": "RUB",
+        "price": "3000"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111c33;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #a78bfa;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, #0f172a 0%, #111827 100%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(15, 23, 42, 0.8);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      gap: 16px;
+    }
+
+    .logo { font-weight: 800; letter-spacing: 0.3px; }
+    .logo span { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1px solid transparent;
+      transition: 0.2s;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #08111f;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-ghost {
+      border-color: rgba(148, 163, 184, 0.35);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 80px 0 64px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.08;
+      margin: 0 0 18px;
+      letter-spacing: -1.5px;
+    }
+
+    h1 span {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .lead {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 620px;
+      margin: 0 0 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, rgba(56, 189, 248, 0.12), rgba(167, 139, 250, 0.08));
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-card h3 { margin: 0 0 14px; font-size: 16px; }
+
+    .stat {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px dashed rgba(148, 163, 184, 0.18);
+      font-size: 14px;
+    }
+
+    .stat:last-child { border-bottom: 0; }
+    .stat b { color: var(--accent); }
+
+    section { padding: 64px 0; }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: clamp(26px, 3.5vw, 40px);
+      line-height: 1.15;
+      margin: 0 0 10px;
+      letter-spacing: -0.8px;
+    }
+
+    .section-head p { margin: 0; color: var(--muted); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: rgba(17, 28, 51, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: var(--radius);
+      padding: 22px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: rgba(56, 189, 248, 0.12);
+      font-size: 22px;
+      margin-bottom: 14px;
+    }
+
+    .card h3 { margin: 0 0 8px; font-size: 19px; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .card ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card li { margin: 4px 0; }
+
+    /* ===== Цены ===== */
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .price-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      padding: 26px 22px;
+      border-radius: 20px;
+      background: rgba(17, 28, 51, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      transition: 0.2s;
+    }
+
+    .price-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .price-card.featured {
+      border-color: rgba(56, 189, 248, 0.55);
+      background: linear-gradient(180deg, rgba(56, 189, 248, 0.10), rgba(17, 28, 51, 0.72));
+      box-shadow: 0 20px 50px rgba(56, 189, 248, 0.14);
+    }
+
+    .price-tag {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #08111f;
+      white-space: nowrap;
+    }
+
+    .price-card h3 { font-size: 18px; margin: 0 0 4px; }
+    .price-sub { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+
+    .price-value {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.1;
+      margin: 0 0 4px;
+    }
+
+    .price-value span {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0;
+    }
+
+    .price-note { color: var(--muted); font-size: 13px; margin: 0 0 18px; }
+
+    .price-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px;
+      display: grid;
+      gap: 9px;
+      font-size: 14px;
+      color: var(--muted);
+      flex: 1;
+    }
+
+    .price-list li { position: relative; padding-left: 22px; }
+
+    .price-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .price-card .btn { width: 100%; }
+
+    .pricing-note {
+      margin-top: 18px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* ===== Процесс ===== */
+    .process {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+    }
+
+    .step {
+      background: rgba(17, 28, 51, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .step b {
+      display: block;
+      color: var(--accent);
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    .step span { font-size: 14px; color: var(--muted); }
+
+    /* ===== Портфолио ===== */
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .work {
+      position: relative;
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      padding: 0;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(167, 139, 250, 0.16));
+      cursor: pointer;
+      transition: 0.2s;
+      display: block;
+      color: inherit;
+      font-family: inherit;
+      text-align: left;
+      width: 100%;
+    }
+
+    .work:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.55);
+    }
+
+    .work img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .work::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 40%, rgba(15, 23, 42, 0.95) 100%);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .work-info {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 18px;
+      z-index: 2;
+    }
+
+    .work h3 {
+      position: relative;
+      margin: 0 0 4px;
+      font-size: 16px;
+      line-height: 1.25;
+    }
+
+    .work p {
+      position: relative;
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .work-count {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.22);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    /* ===== Лайтбокс ===== */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.94);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 60px 20px 30px;
+      touch-action: pan-y;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      border: none;
+      color: #fff;
+      font-size: 26px;
+      line-height: 1;
+      cursor: pointer;
+      z-index: 3;
+      transition: 0.2s;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      border: none;
+      color: #fff;
+      font-size: 30px;
+      line-height: 1;
+      cursor: pointer;
+      z-index: 3;
+      transition: 0.2s;
+    }
+
+    .lightbox-prev { left: 16px; }
+    .lightbox-next { right: 16px; }
+
+    .lightbox-close:hover,
+    .lightbox-prev:hover,
+    .lightbox-next:hover { background: rgba(255, 255, 255, 0.22); }
+
+    .lightbox-content {
+      max-width: 960px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(167, 139, 250, 0.2));
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .lightbox-meta {
+      text-align: center;
+      color: #e5e7eb;
+    }
+
+    .lightbox-meta h3 { margin: 0 0 4px; font-size: 18px; }
+    .lightbox-meta p { margin: 0; color: #94a3b8; font-size: 14px; }
+    .lightbox-counter {
+      margin-top: 8px !important;
+      color: var(--accent) !important;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ===== CTA с формой ===== */
+    .cta {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(167, 139, 250, 0.16));
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 24px;
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .cta-text h2 { margin: 0 0 8px; }
+    .cta-text p { margin: 0; color: var(--muted); }
+
+    .cta-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .cta-form .form-row { display: grid; gap: 6px; }
+
+    .cta-form label {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .cta-form input,
+    .cta-form textarea {
+      width: 100%;
+      padding: 11px 14px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 10px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+
+    .cta-form input:focus,
+    .cta-form textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: rgba(15, 23, 42, 0.9);
+    }
+
+    .cta-form textarea {
+      min-height: 88px;
+      resize: vertical;
+    }
+
+    .cta-form .btn { width: 100%; margin-top: 4px; }
+
+    .cta-form .form-status {
+      font-size: 13px;
+      margin: 0;
+      min-height: 18px;
+      color: var(--muted);
+    }
+
+    .cta-form .form-status.success { color: #4ade80; }
+    .cta-form .form-status.error { color: #f87171; }
+
+    .cta-form .hint {
+      font-size: 11px;
+      color: var(--muted);
+      margin: 0;
+      opacity: 0.8;
+    }
+
+    .botcheck { display: none !important; }
+
+    /* ===== Контакты ===== */
+    .contacts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .contact-card {
+      background: rgba(17, 28, 51, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    .contact-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 11px 0;
+      border-bottom: 1px dashed rgba(148, 163, 184, 0.18);
+      font-size: 15px;
+    }
+
+    .contact-row:last-child { border-bottom: 0; }
+    .contact-row span { color: var(--muted); }
+    .contact-row a { color: var(--accent); font-weight: 600; }
+
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.15);
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding-top: 56px; }
+      .grid, .portfolio { grid-template-columns: 1fr 1fr; }
+      .process { grid-template-columns: 1fr 1fr; }
+      .pricing { grid-template-columns: 1fr; }
+      .cta { grid-template-columns: 1fr; }
+      .contacts { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 620px) {
+      .grid, .portfolio, .process { grid-template-columns: 1fr; }
+      .hero { padding: 44px 0; }
+      h1 { letter-spacing: -0.8px; }
+      .hero-actions .btn { width: 100%; }
+      .nav .btn { padding: 10px 14px; font-size: 13px; }
+
+      .lightbox-prev { left: 6px; }
+      .lightbox-next { right: 6px; }
+      .lightbox-prev,
+      .lightbox-next { width: 42px; height: 42px; font-size: 24px; }
+      .lightbox-img { max-height: 60vh; }
+
+      .cta { padding: 24px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#">SiteLend<span>.</span>studio</a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#pricing">Цены</a>
+        <a href="#process">Процесс</a>
+        <a href="#portfolio">Работы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn btn-primary" href="#cta">Обсудить проект</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <div class="badge">Сайты • карточки товаров • инфографика</div>
+        <h1>Создаю <span>сайты, карточки товаров и инфографику</span>, которые помогают продавать</h1>
+        <p class="lead">
+          Помогаю экспертам и бизнесу выглядеть профессионально в онлайне:
+          делаю сайты-визитки и лендинги, оформляю карточки товаров для маркетплейсов,
+          рисую инфографику для соцсетей и рекламы.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cta">Оставить заявку</a>
+          <a class="btn btn-ghost" href="#services">Смотреть услуги</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Коротко обо мне</h3>
+        <div class="stat"><span>Сайты</span><b>визитки и лендинги</b></div>
+        <div class="stat"><span>Карточки</span><b>WB / Ozon / Яндекс Маркет</b></div>
+        <div class="stat"><span>Инфографика</span><b>для товаров и соцсетей</b></div>
+        <div class="stat"><span>Сроки</span><b>от 2 дней</b></div>
+      </div>
+    </section>
+
+    <section class="container" id="services">
+      <div class="section-head">
+        <h2>Услуги</h2>
+        <p>Можно заказать одну задачу или в комплексе: сайт + тг бот для приема сообщений + хостинг и домен.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌐</div>
+          <h3>Создание сайтов</h3>
+          <p>Сайт-визитка, лендинг или мини-каталог: адаптивный дизайн, понятная структура, настройка под мобильные.</p>
+          <ul>
+            <li>Сайт-визитка</li>
+            <li>Лендинг под услугу</li>
+            <li>Доработка и редизайн</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛍️</div>
+          <h3>Карточки товаров</h3>
+          <p>Оформление карточек для маркетплейсов: структура, тексты, визуал, акценты на преимуществах.</p>
+          <ul>
+            <li>Wildberries / Ozon</li>
+            <li>Яндекс Маркет</li>
+            <li>SEO-описания и ключи</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">📊</div>
+          <h3>Инфографика</h3>
+          <p>Понятные визуальные блоки, которые объясняют ценность товара и повышают конверсию карточки.</p>
+          <ul>
+            <li>Для маркетплейсов</li>
+            <li>Для соцсетей</li>
+            <li>Презентации и баннеры</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="pricing">
+      <div class="section-head">
+        <h2>Цены</h2>
+        <p>Ориентировочные стартовые цены. Финальную стоимость согласуем после короткого брифа — зависит от объёма и сложности.</p>
+      </div>
+
+      <div class="pricing">
+        <article class="price-card">
+          <h3>Старт</h3>
+          <p class="price-sub">Сайт-визитка</p>
+          <div class="price-value">от 3 000 <span>₽</span></div>
+          <p class="price-note">Срок: 2–3 дня</p>
+          <ul class="price-list">
+            <li>Одностраничный сайт</li>
+            <li>Адаптация под компьютер и смартфон</li>
+            <li>Кнопки связи и форма</li>
+            <li>1 круг правок</li>
+          </ul>
+          <a class="btn btn-ghost" href="#cta">Обсудить</a>
+        </article>
+
+        <article class="price-card featured">
+          <div class="price-tag">Популярное</div>
+          <h3>Оптимум</h3>
+          <p class="price-sub">Лендинг + бот + хостинг</p>
+          <div class="price-value">от 5 000 <span>₽</span></div>
+          <p class="price-note">Срок: 2–5 дней</p>
+          <ul class="price-list">
+            <li>Лендинг под услугу</li>
+            <li>Хостинг и домен</li>
+            <li>тг бот для приема заявок</li>
+            <li>2 круга правок</li>
+          </ul>
+          <a class="btn btn-primary" href="#cta">Обсудить</a>
+        </article>
+
+        <article class="price-card">
+          <p class="price-sub">Карточки и инфографика</p>
+          <!-- TODO: замените 3 000 на свою реальную цену -->
+          <div class="price-value">от  <span>₽</span></div>
+          <p class="price-note">Срок: 1–3 дня</p>
+          <ul class="price-list">
+            <li>Создание инфографики</li>
+            <li>Оптимизация названий, описаний, характеристик (SЕО-наполнение)</li>
+            <li>Подбор ключевых слов для продвижения</li>
+            <li>Работа с рейтингами и отзывами</li>
+          </ul>
+          <a class="btn btn-ghost" href="#cta">Обсудить</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="process">
+      <div class="section-head">
+        <h2>Как проходит работа</h2>
+        <p>Прозрачный процесс без сюрпризов: от заявки до готового результата.</p>
+      </div>
+
+      <div class="process">
+        <div class="step"><b>01</b><span>Заявка и обсуждение задачи</span></div>
+        <div class="step"><b>02</b><span>Бриф, примеры, сроки</span></div>
+        <div class="step"><b>03</b><span>Концепция и первый вариант</span></div>
+        <div class="step"><b>04</b><span>Правки и согласование</span></div>
+        <div class="step"><b>05</b><span>Передача файлов и запуск</span></div>
+      </div>
+    </section>
+
+    <section class="container" id="portfolio">
+      <div class="section-head">
+        <h2>Примеры работ</h2>
+        <p>Нажмите на карточку — откроются фото кейса. Замените картинки в папке <code>img/</code> и подписи под ваши проекты.</p>
+      </div>
+
+      <div class="portfolio">
+        <button class="work" type="button" data-case="paris" aria-label="Открыть кейс: индивидуальные экскурсии по Парижу">
+          <img src="img/paris-1.jpg" alt="Сайт для индивидуальных экскурсий по Парижу — первый экран" loading="lazy" width="1200" height="900">
+          <div class="work-info">
+            <h3>Индивидуальные экскурсии по Парижу</h3>
+            <p>Сайт-визитка • адаптив • форма бронирования</p>
+            <span class="work-count">4 фото</span>
+          </div>
+        </button>
+
+        <button class="work" type="button" data-case="coffee" aria-label="Открыть кейс: сайт для кофейни">
+          <img src="img/coffee-1.jpg" alt="Сайт для кофейни — главный экран с меню" loading="lazy" width="1200" height="900">
+          <div class="work-info">
+            <h3>Сайт для кофейни</h3>
+            <p>Меню • карта • адаптив • форма связи</p>
+            <span class="work-count">4 фото</span>
+          </div>
+        </button>
+
+        <button class="work" type="button" data-case="infographic" aria-label="Открыть кейс: инфографика для маркетплейса">
+          <img src="img/info-1.jpg" alt="Инфографика для маркетплейса — обложка карточки товара" loading="lazy" width="1200" height="900">
+          <div class="work-info">
+            <h3>Инфографика для маркетплейса</h3>
+            <p>Карточки • слайды • тексты • единый стиль</p>
+            <span class="work-count">4 фото</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <section class="container" id="cta">
+      <div class="cta">
+        <div class="cta-text">
+          <h2>Нужен сайт или оформление?</h2>
+          <p>Оставьте заявку — отвечу в течение дня, предложу решение и сроки.</p>
+        </div>
+
+        <form class="cta-form" id="contact-form" novalidate>
+          <input type="hidden" name="access_key" value="026c08c3-9e8b-40dc-8f82-e66e89965510">
+          <input type="hidden" name="subject" value="Новая заявка с сайта SiteLend.studio">
+          <input type="hidden" name="from_name" value="SiteLend.studio">
+          <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form-row">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" required maxlength="80" autocomplete="name" placeholder="Как к вам обращаться">
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required maxlength="120" autocomplete="email" placeholder="you@example.com">
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Телефон или Telegram (необязательно)</label>
+            <input type="text" id="phone" name="phone" maxlength="80" autocomplete="tel" placeholder="+7 ... или @username">
+          </div>
+
+          <div class="form-row">
+            <label for="message">Задача</label>
+            <textarea id="message" name="message" required maxlength="2000" placeholder="Коротко о проекте: что нужно, сроки, ссылки"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Отправить заявку</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="hint">Нажимая «Отправить», вы соглашаетесь на обработку данных для ответа на заявку.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="container" id="contacts">
+      <div class="section-head">
+        <h2>Контакты</h2>
+        <p>Можно написать напрямую</p>
+      </div>
+      <div class="contacts">
+        <div class="contact-card">
+          <div class="contact-row"><span>Telegram</span><a href="https://t.me/anperov">@anperov</a></div>
+          <div class="contact-row"><span>Email</span><a href="mailto:gargen2@mail.ru">gargen2@mail.ru</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>© 2026 SiteLend.studio. Сайты, карточки товаров, инфографика.</span>
+    <span>Сделано с вниманием к деталям</span>
+  </footer>
+
+  <!-- Лайтбокс -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Просмотр кейса">
+    <button class="lightbox-close" type="button" aria-label="Закрыть">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Предыдущее фото">‹</button>
+    <button class="lightbox-next" type="button" aria-label="Следующее фото">›</button>
+    <div class="lightbox-content">
+      <img class="lightbox-img" src="" alt="" loading="lazy" width="1200" height="800">
+      <div class="lightbox-meta">
+        <h3 class="lightbox-title"></h3>
+        <p class="lightbox-desc"></p>
+        <p class="lightbox-counter"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ====== Данные кейсов ======
+    const cases = {
+      paris: {
+        title: 'Индивидуальные экскурсии по Парижу',
+        desc: 'Сайт-визитка для гида • адаптив • форма бронирования • фотогалерея',
+        photos: [
+          'img/paris-1.jpg',
+          'img/paris-2.jpg',
+          'img/paris-3.jpg',
+          'img/paris-4.jpg'
+        ]
+      },
+      coffee: {
+        title: 'Сайт для кофейни',
+        desc: 'Сайт-визитка • меню • карта • адаптив • форма связи',
+        photos: [
+          'img/coffee-1.jpg',
+          'img/coffee-2.jpg',
+          'img/coffee-3.jpg',
+          'img/coffee-4.jpg'
+        ]
+      },
+      infographic: {
+        title: 'Инфографика для маркетплейса',
+        desc: 'Карточки товаров • инфографика • тексты • единый стиль',
+        photos: [
+          'img/info-1.jpg',
+          'img/info-2.jpg',
+          'img/info-3.jpg',
+          'img/info-4.jpg'
+        ]
+      }
+    };
+
+    // ====== Лайтбокс ======
+    const lb = document.getElementById('lightbox');
+    const lbImg = lb.querySelector('.lightbox-img');
+    const lbTitle = lb.querySelector('.lightbox-title');
+    const lbDesc = lb.querySelector('.lightbox-desc');
+    const lbCounter = lb.querySelector('.lightbox-counter');
+
+    let currentPhotos = [];
+    let currentIndex = 0;
+
+    function render() {
+      lbImg.src = currentPhotos[currentIndex];
+      lbImg.alt = lbTitle.textContent + ' — фото ' + (currentIndex + 1);
+      lbCounter.textContent = (currentIndex + 1) + ' / ' + currentPhotos.length;
+    }
+
+    function openCase(key) {
+      const item = cases[key];
+      if (!item) return;
+      currentPhotos = item.photos;
+      currentIndex = 0;
+      lbTitle.textContent = item.title;
+      lbDesc.textContent = item.desc;
+      render();
+      lb.classList.add('open');
+      lb.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCase() {
+      lb.classList.remove('open');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function nextPhoto() {
+      currentIndex = (currentIndex + 1) % currentPhotos.length;
+      render();
+    }
+
+    function prevPhoto() {
+      currentIndex = (currentIndex - 1 + currentPhotos.length) % currentPhotos.length;
+      render();
+    }
+
+    document.querySelectorAll('[data-case]').forEach(el => {
+      el.addEventListener('click', () => openCase(el.dataset.case));
+    });
+
+    lb.querySelector('.lightbox-close').addEventListener('click', closeCase);
+    lb.querySelector('.lightbox-next').addEventListener('click', nextPhoto);
+    lb.querySelector('.lightbox-prev').addEventListener('click', prevPhoto);
+    lb.addEventListener('click', e => { if (e.target === lb) closeCase(); });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeCase();
+      if (e.key === 'ArrowRight') nextPhoto();
+      if (e.key === 'ArrowLeft') prevPhoto();
+    });
+
+    // ====== Свайп в лайтбоксе (телефон) ======
+    let touchStartX = 0;
+    let touchStartY = 0;
+    const SWIPE_THRESHOLD = 50;
+
+    lb.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+      touchStartY = e.changedTouches[0].screenY;
+    }, { passive: true });
+
+    lb.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      const dy = e.changedTouches[0].screenY - touchStartY;
+      // Игнорируем вертикальные свайпы (скролл) и слишком короткие
+      if (Math.abs(dx) < SWIPE_THRESHOLD || Math.abs(dx) < Math.abs(dy)) return;
+      if (dx > 0) prevPhoto();
+      else nextPhoto();
+    }, { passive: true });
+
+    // ====== Форма (Web3Forms) ======
+    const form = document.getElementById('contact-form');
+    const status = document.getElementById('form-status');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = form.querySelector('button[type="submit"]');
+
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+
+      if (!name || !email || !message) {
+        status.textContent = 'Заполните имя, email и описание задачи.';
+        status.className = 'form-status error';
+        return;
+      }
+
+      status.textContent = 'Отправляем…';
+      status.className = 'form-status';
+      btn.disabled = true;
+
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: new FormData(form)
+        });
+        const data = await res.json();
+        if (data.success) {
+          status.textContent = 'Спасибо! Заявка отправлена, отвечу в ближайшее время.';
+          status.className = 'form-status success';
+          form.reset();
+        } else {
+          status.textContent = 'Не удалось отправить. Попробуйте ещё раз.';
+          status.className = 'form-status error';
+        }
+      } catch (err) {
+        status.textContent = 'Ошибка сети. Попробуйте ещё раз.';
+        status.className = 'form-status error';
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
